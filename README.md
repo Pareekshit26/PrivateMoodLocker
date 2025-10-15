@@ -4,6 +4,26 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
+
+## 📲 App Features
+
+- Multi-step wizard UI:
+  1. Name Input
+  2. Age Input
+  3. Mood Picker (Emoji-based)
+  4. Intensity Slider
+  5. Review & Save screen
+- Local entry storage via `AsyncStorage`
+- **AES-256 encryption at rest**
+- Navigation between steps with state preserved
+- “View Entries” screen to display previously saved logs
+- Built with React Navigation and Context API (no prop drilling)
+
+{
+  "iv": "randomly_generated_iv",
+  "ciphertext": "encrypted_json_string"
+}
+
 ## Step 1: Start Metro
 
 First, you will need to run **Metro**, the JavaScript build tool for React Native.

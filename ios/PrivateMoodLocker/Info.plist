@@ -26,6 +26,18 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>CormorantGaramond-Medium.ttf</string>
+		<string>CormorantGaramond-Regular.ttf</string>
+		<string>Tinos-Bold.ttf</string>
+		<string>Tinos-Regular.ttf</string>
+		<string>MaterialIcons.ttf</string>
+		<string>FontAwesome.ttf</string>
+		<string>MaterialCommunityIcons.ttf</string>
+		<string>EvilIcons.ttf</string>
+		<string>Ionicons.ttf</string>
+	</array>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
